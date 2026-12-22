@@ -1,0 +1,52 @@
+# SPDX-FileCopyrightText: Copyright CobaltCore contributors.
+#
+# SPDX-License-Identifier: Apache-2.0
+
+version: 2
+
+updates:
+- package-ecosystem: "github-actions"
+  directory: "/"
+  groups:
+    ci:
+      patterns:
+      - "*"
+  schedule:
+    interval: "weekly"
+    day: "sunday"
+  labels:
+  - kind/dependency
+  - kind/chore
+- package-ecosystem: "gomod"
+  directory: "/"
+  groups:
+    go:
+      update-types: [ "minor", "patch" ]
+  schedule:
+    interval: "weekly"
+    day: "sunday"
+  labels:
+  - kind/dependency
+  - kind/chore
+- package-ecosystem: "docker"
+  directory: "/"
+  groups:
+    docker:
+      update-types: [ "minor", "patch" ]
+  schedule:
+    interval: "weekly"
+    day: "sunday"
+  labels:
+  - kind/dependency
+  - kind/chore
+- package-ecosystem: "npm"
+  directory: "/"
+  groups:
+    node:
+      update-types: [ "minor", "patch" ]
+  schedule:
+    interval: "weekly"
+    day: "sunday"
+  labels:
+  - kind/dependency
+  - kind/chore
