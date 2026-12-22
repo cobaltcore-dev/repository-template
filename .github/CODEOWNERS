@@ -1,0 +1,20 @@
+# SPDX-FileCopyrightText: Copyright CobaltCore contributors.
+#
+# SPDX-License-Identifier: Apache-2.0
+
+# Default owners for everything in the repo.
+# Unless a later match takes precedence, the Maintainers team
+# will be requested for review when someone opens a pull request.
+*       @cobaltcore-dev/maintainers
+
+# Changes on repository settings require admin permissions
+/.github/settings.yml   @cobaltcore-dev/admins
+/.github/CODEOWNERS     @cobaltcore-dev/admins
+
+# Owners for specific directories
+#/docs/  @cobaltcore-dev/<team>
+#/src/   @cobaltcore-dev/<team>
+
+# Owners for specific file types
+#*.md    @cobaltcore-dev/<team>
+#*.go    @cobaltcore-dev/<team>
