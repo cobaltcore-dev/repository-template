@@ -36,7 +36,7 @@ This project is open to feature requests, bug reports, and contributions via [Gi
 
 ## Code of Conduct
 
-We as members, contributors, and leaders pledge to make participation in our community a harassment-free experience for everyone. By participating in this project, you agree to abide by its [Code of Conduct](https://github.com/cobaltcore-dev/.github/blob/main/CODE_OF_CONDUCT.md) at all times.
+We as members, contributors, and leaders pledge to make participation in our community a harassment-free experience for everyone. By participating in this project, you agree to abide by its [Code of Conduct](https://github.com/neonephos/.github/blob/main/CODE_OF_CONDUCT.md) at all times.
 
 ## Licensing
 
